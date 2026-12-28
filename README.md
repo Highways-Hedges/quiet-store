@@ -20,6 +20,14 @@ maps of the app's atlas, the titles of its charts, the words of its Illustration
 | `en-ylt` | English | Young's Literal Translation | Public domain ⁵ |
 | `en-darby` | English | Darby Translation | Public domain ⁵ |
 | `en-webster` | English | Webster Bible (1833) | Public domain ⁵ |
+| `fr-lsg` | French (Français) | Louis Segond 1910 | Public domain ⁵ |
+| `es-rv1909` | Spanish (Español) | Reina-Valera 1909 | Public domain ⁵ |
+| `pt-bpm` | Portuguese (Português) | Bíblia Portuguesa Mundial | Public domain ⁵ |
+| `it-riv` | Italian (Italiano) | Riveduta 1927 | Public domain ⁵ |
+| `de-lut` | German (Deutsch) | Lutherbibel 1912 | Public domain ⁵ |
+| `ar-svd` | Arabic (العربية) | Smith and Van Dyck | Public domain ⁵ |
+| `zh-cuv` | Chinese (Simplified) (简体中文) | 和合本 | Public domain ⁵ |
+| `zht-cuv` | Chinese (Traditional) (繁體中文) | 和合本 | Public domain ⁵ |
 | `ta-union` | Tamil (தமிழ்) | Tamil Union Version | Public domain ¹ |
 | `hi-ov` | Hindi (हिन्दी) | Hindi O.V. (Old Version) | Public domain ² |
 | `te-ov` | Telugu (తెలుగు) | Telugu O.V. (Old Version) | Public domain ² |
