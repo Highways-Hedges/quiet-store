@@ -13,7 +13,7 @@
    "licence": "Public domain",
    "size": 13025404,
    "sha256": "b91c1f925beb22271a59517517130a8da164aa555e27f7aa98672135efca3cf6",
-   "url": "https://raw.githubusercontent.com/Highways-Hedges/Bible-Packs/main/clarke.commentary"
+   "url": "https://raw.githubusercontent.com/Highways-Hedges/quiet-store/main/clarke.commentary"
   },
   {
    "id": "henry",
@@ -27,7 +27,7 @@
    "licence": "Public domain",
    "size": 19755132,
    "sha256": "ed22a2942dc24b0d556a2cc2f23a91d2041776bd8abd720640937f15d06c8d95",
-   "url": "https://raw.githubusercontent.com/Highways-Hedges/Bible-Packs/main/henry.commentary"
+   "url": "https://raw.githubusercontent.com/Highways-Hedges/quiet-store/main/henry.commentary"
   },
   {
    "id": "gill",
@@ -41,7 +41,7 @@
    "licence": "Public domain",
    "size": 27062396,
    "sha256": "2ead25e7bc790bc1fe9fa7fa3d6ec88b7f4cf91833671d67865dca89c3222fa8",
-   "url": "https://raw.githubusercontent.com/Highways-Hedges/Bible-Packs/main/gill.commentary"
+   "url": "https://raw.githubusercontent.com/Highways-Hedges/quiet-store/main/gill.commentary"
   },
   {
    "id": "newton",
@@ -55,7 +55,7 @@
    "licence": "Public domain",
    "size": 200828,
    "sha256": "35a2560e07cbcd8a3d8e9a01ca43e45e432dc254302b917ff1d05b489705457d",
-   "url": "https://raw.githubusercontent.com/Highways-Hedges/Bible-Packs/main/newton.commentary"
+   "url": "https://raw.githubusercontent.com/Highways-Hedges/quiet-store/main/newton.commentary"
   }
  ]
 }

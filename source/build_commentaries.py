@@ -37,7 +37,7 @@ KJV = os.path.join(OUT, 'en-kjv.db')
 
 FORMAT = 1            # bump when the schema changes (the app refuses newer formats)
 PACK_VERSION = 1      # bump to offer an update of a commentary's content
-CATALOG_BASE = 'https://raw.githubusercontent.com/Highways-Hedges/Bible-Packs/main/'   # as in build_packs.py
+CATALOG_BASE = 'https://raw.githubusercontent.com/Highways-Hedges/quiet-store/main/'   # as in build_packs.py
 
 SWORD = 'https://www.crosswire.org/ftpmirror/pub/sword/packages/rawzip/'
 GILL = 'https://bible.helloao.org/api/c/john-gill/complete.simple.json'
