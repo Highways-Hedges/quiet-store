@@ -120,11 +120,11 @@
    "language": "Tamil",
    "native_language": "தமிழ்",
    "lang": "ta",
-   "pack_version": 6,
+   "pack_version": 7,
    "format": 1,
    "licence": "Public domain (Mohan C. Lazarus & A. Appadurai v. Bible Society of India, Madras HC, C.S. 603/2014, 2019)",
-   "size": 3543956,
-   "sha256": "8cff18816835ec042a9c7f5789dd805283a804e37e5a95ebde9b293215f2913b",
+   "size": 3577192,
+   "sha256": "ac76e9931df20058476f4772e0e24166223dd704de601ee2ca2a04f8c8ec70aa",
    "url": "https://raw.githubusercontent.com/Highways-Hedges/quiet-store/main/ta-union.biblepack"
   },
   {
@@ -134,11 +134,11 @@
    "language": "Hindi",
    "native_language": "हिन्दी",
    "lang": "hi",
-   "pack_version": 6,
+   "pack_version": 7,
    "format": 1,
    "licence": "Public domain (pre-1966 publication; spelling-only revisions do not renew copyright, cf. Mohan C. Lazarus v. Bible Society of India, Madras HC, 2019)",
-   "size": 3110794,
-   "sha256": "e6cd728908fbe64516750d68f821b3ed6b6c62fc80e69ec5e1dbe61ea9367860",
+   "size": 3146853,
+   "sha256": "c1f85cf28dd27d086021cb30d65fa72c6b23f744688a1fc7b8e0c8c8bbb3d6f9",
    "url": "https://raw.githubusercontent.com/Highways-Hedges/quiet-store/main/hi-ov.biblepack"
   },
   {
@@ -148,11 +148,11 @@
    "language": "Telugu",
    "native_language": "తెలుగు",
    "lang": "te",
-   "pack_version": 6,
+   "pack_version": 7,
    "format": 1,
    "licence": "Public domain (pre-1966 publication; spelling-only revisions do not renew copyright, cf. Mohan C. Lazarus v. Bible Society of India, Madras HC, 2019)",
-   "size": 3189535,
-   "sha256": "4712f2e0fdc7e32758b4bdc401fd2aa8ca14ff40bf2befb016a56a5f8d18a9ee",
+   "size": 3227319,
+   "sha256": "c482850309550a8107de97f5174f0cc0f61a48992c5b75b240d88c2291135431",
    "url": "https://raw.githubusercontent.com/Highways-Hedges/quiet-store/main/te-ov.biblepack"
   },
   {
@@ -162,11 +162,11 @@
    "language": "Kannada",
    "native_language": "ಕನ್ನಡ",
    "lang": "kn",
-   "pack_version": 6,
+   "pack_version": 7,
    "format": 1,
    "licence": "Public domain (pre-1966 publication; spelling-only revisions do not renew copyright, cf. Mohan C. Lazarus v. Bible Society of India, Madras HC, 2019)",
-   "size": 3143426,
-   "sha256": "1a62bd0a32b05a951edd6bde6b6e39e33e5755887b5a1581d2494f9d1bfca1ad",
+   "size": 3179699,
+   "sha256": "5754dbbb1c3756ab814af96895007c703f5e27642ba974965aa9db62748991e3",
    "url": "https://raw.githubusercontent.com/Highways-Hedges/quiet-store/main/kn-ov.biblepack"
   },
   {
@@ -176,11 +176,11 @@
    "language": "Malayalam",
    "native_language": "മലയാളം",
    "lang": "ml",
-   "pack_version": 6,
+   "pack_version": 7,
    "format": 1,
    "licence": "Public domain (pre-1966 publication; spelling-only revisions do not renew copyright, cf. Mohan C. Lazarus v. Bible Society of India, Madras HC, 2019)",
-   "size": 3122907,
-   "sha256": "677939f0d0693dbc67a87e5e00708ce8acb8ca2b3fc013e2f077770070a4246c",
+   "size": 3161007,
+   "sha256": "e31ce0856c2e0e9138e0fe94cf45c926e0e76878513c513d9d9de5d9a1c60d3b",
    "url": "https://raw.githubusercontent.com/Highways-Hedges/quiet-store/main/ml-ov.biblepack"
   },
   {
@@ -190,11 +190,11 @@
    "language": "Odia",
    "native_language": "ଓଡ଼ିଆ",
    "lang": "or",
-   "pack_version": 6,
+   "pack_version": 7,
    "format": 1,
    "licence": "Public domain (pre-1966 publication; spelling-only revisions do not renew copyright, cf. Mohan C. Lazarus v. Bible Society of India, Madras HC, 2019)",
-   "size": 3129687,
-   "sha256": "7e88de74db24b046ce2f8937c2c2fceaa113cf59c90479bfee9c8a2fb549d593",
+   "size": 3165506,
+   "sha256": "1a9077336325793a5c5aea722a780146bb73b091181fec9d0a51ba4cc6e0ffbb",
    "url": "https://raw.githubusercontent.com/Highways-Hedges/quiet-store/main/or-ov.biblepack"
   },
   {
@@ -204,11 +204,11 @@
    "language": "Gujarati",
    "native_language": "ગુજરાતી",
    "lang": "gu",
-   "pack_version": 6,
+   "pack_version": 7,
    "format": 1,
    "licence": "Copyright © 2019 Bridge Connectivity Solutions. Creative Commons Attribution-ShareAlike 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)",
-   "size": 3164681,
-   "sha256": "5bdfc1ed8be9b9de60894c4f3816830ca73d14ed4b02a043cce1dfada7af3579",
+   "size": 3200989,
+   "sha256": "12fc5b38d0f31a0e44f273daa9223039c381988e9c44806a37e8a7610491f056",
    "url": "https://raw.githubusercontent.com/Highways-Hedges/quiet-store/main/gu-irv.biblepack"
   },
   {
@@ -218,11 +218,11 @@
    "language": "Marathi",
    "native_language": "मराठी",
    "lang": "mr",
-   "pack_version": 6,
+   "pack_version": 7,
    "format": 1,
    "licence": "Copyright © 2017, 2019 Bridge Connectivity Solutions. Creative Commons Attribution-ShareAlike 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)",
-   "size": 3281921,
-   "sha256": "6b9a7f1d8a2b8c08149f163622069aec433c1791a2d425df712a600cc0b83040",
+   "size": 3317989,
+   "sha256": "7787dd49caf1e31d660130e62560d11ba3ec27479b36332a28694382e0b3694b",
    "url": "https://raw.githubusercontent.com/Highways-Hedges/quiet-store/main/mr-irv.biblepack"
   },
   {
@@ -232,11 +232,11 @@
    "language": "Bengali",
    "native_language": "বাংলা",
    "lang": "bn",
-   "pack_version": 6,
+   "pack_version": 7,
    "format": 1,
    "licence": "Copyright © 2018, 2019 Bridge Connectivity Solutions Pvt. Ltd.. Creative Commons Attribution-ShareAlike 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)",
-   "size": 3095376,
-   "sha256": "33385475b3c1f8b600acae38f11999a5a44cc7b11e095f59246494b002a87349",
+   "size": 3128535,
+   "sha256": "bfe3f10cfa5691847c8c9f893f014a4422ca3e9b893c0c9c4d2fb6c55d51f8e5",
    "url": "https://raw.githubusercontent.com/Highways-Hedges/quiet-store/main/bn-irv.biblepack"
   },
   {
@@ -246,11 +246,11 @@
    "language": "Punjabi",
    "native_language": "ਪੰਜਾਬੀ",
    "lang": "pa",
-   "pack_version": 6,
+   "pack_version": 7,
    "format": 1,
    "licence": "Copyright © 2017, 2019 Bridge Connectivity Solutions. Creative Commons Attribution-ShareAlike 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)",
-   "size": 3117861,
-   "sha256": "f75e89d4884014ad8366c27024f6131f51215d81a040b462cef93832f4d52578",
+   "size": 3154611,
+   "sha256": "1c9db1e9790dcec3d8b5a42e61da7ac59e904be49debb38eb79dc1af43a023c3",
    "url": "https://raw.githubusercontent.com/Highways-Hedges/quiet-store/main/pa-irv.biblepack"
   },
   {
@@ -260,11 +260,11 @@
    "language": "Assamese",
    "native_language": "অসমীয়া",
    "lang": "as",
-   "pack_version": 6,
+   "pack_version": 7,
    "format": 1,
    "licence": "Copyright © 2017, 2018 Bridge Connectivity Solutions. Creative Commons Attribution-ShareAlike 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)",
-   "size": 3232615,
-   "sha256": "9cd5f5200e5bc01f3fc568349c19d37c5436dd9a8f23e969ae86233f1f31b91c",
+   "size": 3269078,
+   "sha256": "d96d0d6344d7969bb982348ed760a1fe334463f2bd349185206d4c282e63c72c",
    "url": "https://raw.githubusercontent.com/Highways-Hedges/quiet-store/main/as-irv.biblepack"
   },
   {
@@ -274,11 +274,11 @@
    "language": "French",
    "native_language": "Français",
    "lang": "fr",
-   "pack_version": 2,
+   "pack_version": 3,
    "format": 1,
    "licence": "Public domain",
-   "size": 2555343,
-   "sha256": "bd97a5847b0f584519b8239330491f7ce2d1bb462708a5a1da91ccbc02371988",
+   "size": 2587799,
+   "sha256": "d82ae744299018d6b8448c9711a6696251749a5446b4877bdbc5b9bea1b15c25",
    "url": "https://raw.githubusercontent.com/Highways-Hedges/quiet-store/main/fr-lsg.biblepack"
   },
   {
@@ -288,11 +288,11 @@
    "language": "Spanish",
    "native_language": "Español",
    "lang": "es",
-   "pack_version": 2,
+   "pack_version": 3,
    "format": 1,
    "licence": "Public domain",
-   "size": 2473287,
-   "sha256": "cc43355a2319803af82d2e76c59b9337cfea9e3b5b19f6fbce95212d9a9bc2c9",
+   "size": 2507710,
+   "sha256": "6941a6997c6bbe77bc6df3171c86de344e368ee27129e49a9a6a528d5779a6e9",
    "url": "https://raw.githubusercontent.com/Highways-Hedges/quiet-store/main/es-rv1909.biblepack"
   },
   {
@@ -302,11 +302,11 @@
    "language": "Portuguese",
    "native_language": "Português",
    "lang": "pt",
-   "pack_version": 2,
+   "pack_version": 3,
    "format": 1,
    "licence": "Public domain",
-   "size": 2497886,
-   "sha256": "ad0ab3d34224ce4610787b50a8a57fb1f9f2b4faa137009c27c3d8fabf3e7de4",
+   "size": 2531561,
+   "sha256": "737a5b388cc60dfb4e02b087dd6de722fbbf2a1ebd4cbf7ddf3ceba9b9c0f8e2",
    "url": "https://raw.githubusercontent.com/Highways-Hedges/quiet-store/main/pt-bpm.biblepack"
   },
   {
@@ -316,11 +316,11 @@
    "language": "Italian",
    "native_language": "Italiano",
    "lang": "it",
-   "pack_version": 2,
+   "pack_version": 3,
    "format": 1,
    "licence": "Public domain",
-   "size": 2570830,
-   "sha256": "da6cfa989d05ec47f125c585c82606609c2b3a9c36baf222f7a4bf821229e1d5",
+   "size": 2601522,
+   "sha256": "9873dffa6769a173fc60275aff529fcc1ddee69a1a5bfd755b0196e5ba8a5471",
    "url": "https://raw.githubusercontent.com/Highways-Hedges/quiet-store/main/it-riv.biblepack"
   },
   {
@@ -330,11 +330,11 @@
    "language": "German",
    "native_language": "Deutsch",
    "lang": "de",
-   "pack_version": 2,
+   "pack_version": 3,
    "format": 1,
    "licence": "Public domain",
-   "size": 2525821,
-   "sha256": "ff53c4844b5611130990d7ba4d7dc22df2183d2a5686063dc262deff92e084b3",
+   "size": 2561165,
+   "sha256": "4860fb1c62e4569b54867e0226aa985b0bcaa1f503b6f7d454e8112926941b80",
    "url": "https://raw.githubusercontent.com/Highways-Hedges/quiet-store/main/de-lut.biblepack"
   },
   {
@@ -344,11 +344,11 @@
    "language": "Arabic",
    "native_language": "العربية",
    "lang": "ar",
-   "pack_version": 2,
+   "pack_version": 3,
    "format": 1,
    "licence": "Public domain",
-   "size": 2821923,
-   "sha256": "f4d11e387b585e16d563db932ca59c46e85561c61e865de172db5d6c296e4e79",
+   "size": 2855605,
+   "sha256": "c5a724f85518eb42aa3b6c093e958b563b13a0e7df54827d05b709f5894302ea",
    "url": "https://raw.githubusercontent.com/Highways-Hedges/quiet-store/main/ar-svd.biblepack"
   },
   {
@@ -358,11 +358,11 @@
    "language": "Chinese (Simplified)",
    "native_language": "简体中文",
    "lang": "zh",
-   "pack_version": 2,
+   "pack_version": 3,
    "format": 1,
    "licence": "Public domain",
-   "size": 2365287,
-   "sha256": "6401b28c6fb4ad97471b984e6100199a8b5353af77b7f1b119b5f2eb77bdd897",
+   "size": 2412402,
+   "sha256": "d5b4286db3de575969013d95650acf0bf8096a69b8f06d2ca6ee502a0cfb912a",
    "url": "https://raw.githubusercontent.com/Highways-Hedges/quiet-store/main/zh-cuv.biblepack"
   },
   {
@@ -372,11 +372,11 @@
    "language": "Chinese (Traditional)",
    "native_language": "繁體中文",
    "lang": "zh-Hant",
-   "pack_version": 2,
+   "pack_version": 3,
    "format": 1,
    "licence": "Public domain",
-   "size": 2368189,
-   "sha256": "b411a8b6ee8a8da4b037fc6618276c0684f946398d29b31722c64d00b9cbef3c",
+   "size": 2417305,
+   "sha256": "d44d0b0d59f25b612b4d3e704a29cabedbea75357e4c5d27a0ee61c8a60467b8",
    "url": "https://raw.githubusercontent.com/Highways-Hedges/quiet-store/main/zht-cuv.biblepack"
   }
  ]
