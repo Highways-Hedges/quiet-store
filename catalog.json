@@ -274,11 +274,11 @@
    "language": "French",
    "native_language": "Français",
    "lang": "fr",
-   "pack_version": 2,
+   "pack_version": 3,
    "format": 1,
    "licence": "Public domain",
-   "size": 2555343,
-   "sha256": "bd97a5847b0f584519b8239330491f7ce2d1bb462708a5a1da91ccbc02371988",
+   "size": 2777334,
+   "sha256": "2886dfe6c253f0585784e331beef0d2b901d2d6701e18b847b5a939c8dc65df2",
    "url": "https://raw.githubusercontent.com/Highways-Hedges/quiet-store/main/fr-lsg.biblepack"
   },
   {
